@@ -1,3 +1,3 @@
 | Chinese | English |
 | ---     | ---     |
-| 你好    ｜ Hello |
+| 你好 ｜ Hello |
