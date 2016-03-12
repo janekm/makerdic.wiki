@@ -23,4 +23,4 @@ Some useful shops (no guarantees but I've used these with success in the past):
 | Shop Focus | Notes | URL |
 | --- | --- | --- |
 | 3D Printing (SLA) | Send them the file on aliwangwang, and tell them how many sets, they will send a price. Very quick and great quality | https://580zt.taobao.com |
-| Hobby Shop | https://enlly.taobao.com | I get colours for painting 3D models from them |
+| Hobby Shop | I get colours for painting 3D models from them | https://enlly.taobao.com |
