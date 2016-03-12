@@ -2,13 +2,12 @@
 | ------------- | ------------- |
 | 扯个 有没有吗？  | Do you have this item?  |
 | 10个可以吗？  | Is 10 pieces ok? |
-| 顺丰可以吗? | Can you ship by Shunfeng? |
-| 顺丰要多少邮费? | How much for Shunfeng? |
-| 改一下 | Please change the price (used after asking for Shunfeng shipping) |
+| 顺丰可以吗? | Can you ship by SF Express? |
+| 顺丰要多少邮费? | How much for SF Express? |
+| 改一下 | Please change the price (used after asking for SF Express shipping) |
 | 数量要多少 | What quantity do you need? |
 | 没收到，再发一遍 | I didn’t receive the file, please send it again. (If the seller tried to send you a file on Aliwangwang) |
-| 请问你们春节前还发货吗？ | I didn’t receive the file, please send it again. (If the seller tried to send you a file on Aliwangwang) |
-| 请问你们春节前还发货吗？| Can you send before CNY? |
+| 请问你们春节前还发货吗？| Can you send before Chinese New Year? |
 | 可以便宜点吗? | Can you reduce the price? |
 | 要10套 | I want 10 sets |
 
