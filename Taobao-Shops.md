@@ -33,7 +33,7 @@ Some useful shops (no guarantees but I've used these with success in the past):
 | LEDs | Has some specialty types like reverse mount | https://shop59784692.taobao.com |
 | Resistors / Capacitors | Precision resistors | https://shop68460958.taobao.com |
 | Weigh scales / strain gauges / amplifiers | | https://shop106981566.taobao.com |
-| Light up touch-button | | https://detail.tmall.com/item.htm?id=523281765455&_u=ck1rlm97653 |
+| Light up touch-button | | https://detail.tmall.com/item.htm?id=523281765455 |
 | Cheap radio modules | | https://shop128000514.taobao.com |
 | Wireless power transfer modules | | https://liucr.taobao.com |
 | NRF51 BLE modules | | https://ohtcom.taobao.com |
