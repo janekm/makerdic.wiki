@@ -1,13 +1,13 @@
 Some useful shops (no guarantees but I've used these with success in the past):
 
 
-*** Services
+### Services
 | Shop Focus | Notes | URL |
 | --- | --- | --- |
 | 3D Printing (SLA) | Send them the file on aliwangwang, and tell them how many sets, they will send a price. Very quick and great quality | https://580zt.taobao.com |
 | Stencils | This shop has some 58RMB "prototype" stencils | https://jzsmtgw.taobao.com |
 
-*** Materials
+### Materials
 | Shop Focus | Notes | URL |
 | --- | --- | --- |
 | Hobby Shop | I get colours for painting 3D models from them | https://enlly.taobao.com |
@@ -23,7 +23,9 @@ Some useful shops (no guarantees but I've used these with success in the past):
 | Lightpipes | | https://shop109106457.taobao.com |
 | Magnets | | https://lalaci.taobao.com |
 
-*** Electronic Components
+### Electronic Components
+| Shop Focus | Notes | URL |
+| --- | --- | --- |
 | Electronics, Connectors | Got some connectors from here before. Offers a BOM service but I haven't tried theirs | https://szdidi.taobao.com |
 | Batteries | Zoncell LiPo batteries | https://inf93.taobao.com |
 | Battery holders | | https://linsuns.taobao.com |
@@ -39,7 +41,7 @@ Some useful shops (no guarantees but I've used these with success in the past):
 | Battery clips | | https://canway.taobao.com |
 | Crystal oscillators | | https://shop106734442.taobao.com |
 
-*** Tools
+### Tools
 | Shop Focus | Notes | URL |
 | --- | --- | --- |
 | Tools | I got a nice hotplate here | https://sz-tctc.taobao.com |
@@ -48,7 +50,7 @@ Some useful shops (no guarantees but I've used these with success in the past):
 | Breakout boards | | https://cjmcu.taobao.com |
 | ESP8266 / NodeMCU | | https://anxinke.taobao.com |
 
-*** Miscellaneous
+### Miscellaneous
 | Shop Focus | Notes | URL |
 | --- | --- | --- |
 | Japanese pens | | https://njltwh.taobao.com |
